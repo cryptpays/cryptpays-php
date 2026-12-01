@@ -8,7 +8,7 @@ The `0.1.x` line is pre-stable and receives security fixes while it is the curre
 
 Report suspected vulnerabilities privately to [security@cryptpays.com](mailto:security@cryptpays.com). Do not open a public issue containing exploit details, callback URLs, merchant data, transaction records, credentials, wallet material, or production configuration.
 
-The domain is configured to accept mail, but the project owner must still confirm end-to-end delivery to this mailbox before publication. This policy does not promise a response time, remediation deadline, or bug bounty.
+This policy does not promise a response time, remediation deadline, or bug bounty.
 
 Include the affected SDK version, a minimal local reproduction, expected impact, and any suggested mitigation. Use synthetic values and redact capability-bearing callback URLs.
 
