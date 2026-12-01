@@ -1,0 +1,10 @@
+parameters:
+    level: 8
+    paths:
+        - examples
+        - src
+        - tests
+        - tools
+    tmpDir: .phpunit.cache/phpstan
+    treatPhpDocTypesAsCertain: true
+    reportUnmatchedIgnoredErrors: true
