@@ -1,6 +1,6 @@
 # Merchant examples
 
-These examples use synthetic addresses and callback references. They do not perform a real payment in the SDK test suite. The package is not yet publicly available; use the local Composer path repository described in the README.
+These examples use synthetic addresses and callback references. They do not perform a real payment in the SDK test suite. Install the released package from [Packagist](https://packagist.org/packages/cryptpays/sdk-php) and see the [official PHP SDK documentation](https://docs.cryptpays.com/sdk-php.html) for the maintained integration guide.
 
 ## Currency discovery
 

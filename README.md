@@ -4,9 +4,11 @@ Official PHP client for the public CryptPays Merchant API. Version `0.1.0` is an
 
 The SDK covers live currency discovery, currency information, payment-address creation, public pricing, callback public-key retrieval, server-side payment logs, and RSA-SHA256 callback verification. It does not contain wallet keys, blockchain signing, payout logic, Admin APIs, or private infrastructure endpoints.
 
-- Website: [cryptpays.com](https://cryptpays.com)
-- Developer documentation: [docs.cryptpays.com](https://docs.cryptpays.com/)
+- Official guide: [PHP SDK documentation](https://docs.cryptpays.com/sdk-php.html)
+- Package: [cryptpays/sdk-php on Packagist](https://packagist.org/packages/cryptpays/sdk-php)
 - Source and issues: [github.com/cryptpays/cryptpays-php](https://github.com/cryptpays/cryptpays-php)
+- SDK directory: [CryptPays integrations](https://cryptpays.com/integrations)
+- Release history: [CryptPays changelog](https://cryptpays.com/changelog)
 
 ## Requirements
 
@@ -18,20 +20,13 @@ Guzzle is included as the default HTTP implementation. Any compatible PSR-18 cli
 
 ## Installation
 
-Once the package is approved and published:
+Install the released package from Packagist:
 
 ```bash
 composer require cryptpays/sdk-php:^0.1
 ```
 
-For this local repository:
-
-```bash
-composer config repositories.cryptpays path /path/to/cryptpays-sdk/php
-composer require cryptpays/sdk-php:@dev
-```
-
-Use a Composer path repository while the package remains unpublished.
+For complete setup and integration guidance, see the [official PHP SDK documentation](https://docs.cryptpays.com/sdk-php.html).
 
 ## Quick start
 
